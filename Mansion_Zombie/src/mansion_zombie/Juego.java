@@ -13,6 +13,7 @@ public class Juego {
 
         System.out.println("ELIGE DIFICULTAD:");
         System.out.println("1. FÁCIL (" + E_Dificultad.FACIL.getMaxHabitaciones() + " HABITACIONES)");
+        System.out.println("2. MEDIO (" + E_Dificultad.MEDIO.getMaxHabitaciones() + " HABITACIONES)");
         System.out.println("2. DIFÍCIL (" + E_Dificultad.DIFICIL.getMaxHabitaciones() + " HABITACIONES)");
         System.out.println("-----------------------------------------------------------------");
 

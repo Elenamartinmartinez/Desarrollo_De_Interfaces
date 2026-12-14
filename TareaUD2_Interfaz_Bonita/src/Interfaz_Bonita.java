@@ -61,8 +61,8 @@ public class Interfaz_Bonita extends javax.swing.JFrame {
             BtnIncio.setForeground(java.awt.Color.WHITE);
         } else {
             BtnIncio.setEnabled(false);
-            BtnIncio.setBackground(java.awt.Color.GRAY);
-            BtnIncio.setForeground(java.awt.Color.LIGHT_GRAY);
+            BtnIncio.setBackground(java.awt.Color.DARK_GRAY);
+            BtnIncio.setForeground(java.awt.Color.WHITE);
         }
     }
 
@@ -197,8 +197,10 @@ public class Interfaz_Bonita extends javax.swing.JFrame {
         BtnIncio.setFont(new java.awt.Font("Roboto", 1, 14)); // NOI18N
         BtnIncio.setForeground(new java.awt.Color(255, 255, 255));
         BtnIncio.setText("Iniciar sesión");
+        BtnIncio.setBorderPainted(false);
         BtnIncio.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         BtnIncio.setDebugGraphicsOptions(javax.swing.DebugGraphics.NONE_OPTION);
+        BtnIncio.setFocusPainted(false);
         BtnIncio.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseEntered(java.awt.event.MouseEvent evt) {
                 BtnIncioMouseEntered(evt);

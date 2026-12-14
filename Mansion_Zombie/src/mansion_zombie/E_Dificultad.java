@@ -2,6 +2,7 @@ package mansion_zombie;
 
 public enum E_Dificultad {
     FACIL (5),
+    MEDIO (7),
     DIFICIL (10);
 
     private final int maxHabitaciones;
