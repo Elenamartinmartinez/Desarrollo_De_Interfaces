@@ -39,48 +39,58 @@ public class MansionZombiev2 extends javax.swing.JFrame {
         BtnJugar = new javax.swing.JButton();
         BtnHistorial = new javax.swing.JButton();
         BtnCargarPartida = new javax.swing.JButton();
-        ChNivelDificultad = new java.awt.Choice();
+        jSelecDificultad = new javax.swing.JComboBox<>();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
         BtnJugar.setText("Jugar");
+        BtnJugar.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
 
         BtnHistorial.setText("Ver histórico");
+        BtnHistorial.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
 
         BtnCargarPartida.setText("Cargar Partida");
+        BtnCargarPartida.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+
+        jSelecDificultad.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "FACIL", "MEDIO", "DIFICIL" }));
+        jSelecDificultad.addActionListener(this::jSelecDificultadActionPerformed);
 
         javax.swing.GroupLayout panelFondo1Layout = new javax.swing.GroupLayout(panelFondo1);
         panelFondo1.setLayout(panelFondo1Layout);
         panelFondo1Layout.setHorizontalGroup(
             panelFondo1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(panelFondo1Layout.createSequentialGroup()
-                .addGap(115, 115, 115)
+                .addGap(135, 135, 135)
                 .addGroup(panelFondo1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
                     .addComponent(BtnHistorial, javax.swing.GroupLayout.PREFERRED_SIZE, 244, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(BtnCargarPartida, javax.swing.GroupLayout.PREFERRED_SIZE, 244, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(BtnJugar, javax.swing.GroupLayout.PREFERRED_SIZE, 244, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 135, Short.MAX_VALUE)
-                .addComponent(ChNivelDificultad, javax.swing.GroupLayout.PREFERRED_SIZE, 196, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(94, 94, 94))
+                .addGap(71, 71, 71)
+                .addComponent(jSelecDificultad, javax.swing.GroupLayout.PREFERRED_SIZE, 185, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(149, Short.MAX_VALUE))
         );
         panelFondo1Layout.setVerticalGroup(
             panelFondo1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(panelFondo1Layout.createSequentialGroup()
                 .addGap(146, 146, 146)
-                .addGroup(panelFondo1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                .addGroup(panelFondo1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(BtnJugar)
-                    .addComponent(ChNivelDificultad, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(74, 74, 74)
+                    .addComponent(jSelecDificultad, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(69, 69, 69)
                 .addComponent(BtnCargarPartida)
-                .addGap(83, 83, 83)
+                .addGap(80, 80, 80)
                 .addComponent(BtnHistorial)
-                .addContainerGap(205, Short.MAX_VALUE))
+                .addContainerGap(213, Short.MAX_VALUE))
         );
 
         getContentPane().add(panelFondo1, java.awt.BorderLayout.CENTER);
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
+
+    private void jSelecDificultadActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jSelecDificultadActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_jSelecDificultadActionPerformed
 
     /**
      * @param args the command line arguments
@@ -111,7 +121,7 @@ public class MansionZombiev2 extends javax.swing.JFrame {
     private javax.swing.JButton BtnCargarPartida;
     private javax.swing.JButton BtnHistorial;
     private javax.swing.JButton BtnJugar;
-    private java.awt.Choice ChNivelDificultad;
+    private javax.swing.JComboBox<String> jSelecDificultad;
     private PanelFondo panelFondo1;
     // End of variables declaration//GEN-END:variables
 }
