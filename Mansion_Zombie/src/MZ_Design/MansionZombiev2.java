@@ -48,12 +48,13 @@ public class MansionZombiev2 extends javax.swing.JFrame {
 
         BtnHistorial.setText("Ver histórico");
         BtnHistorial.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        BtnHistorial.addActionListener(this::BtnHistorialActionPerformed);
 
         BtnCargarPartida.setText("Cargar Partida");
         BtnCargarPartida.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
 
         jSelecDificultad.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "FACIL", "MEDIO", "DIFICIL" }));
-        jSelecDificultad.addActionListener(this::jSelecDificultadActionPerformed);
+        jSelecDificultad.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
 
         javax.swing.GroupLayout panelFondo1Layout = new javax.swing.GroupLayout(panelFondo1);
         panelFondo1.setLayout(panelFondo1Layout);
@@ -88,9 +89,9 @@ public class MansionZombiev2 extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
-    private void jSelecDificultadActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jSelecDificultadActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jSelecDificultadActionPerformed
+    private void BtnHistorialActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_BtnHistorialActionPerformed
+        
+    }//GEN-LAST:event_BtnHistorialActionPerformed
 
     /**
      * @param args the command line arguments
