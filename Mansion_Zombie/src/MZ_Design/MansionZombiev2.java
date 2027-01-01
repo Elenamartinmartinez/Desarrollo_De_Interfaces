@@ -34,63 +34,67 @@ public class MansionZombiev2 extends javax.swing.JFrame {
     @SuppressWarnings("unchecked")
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
+        java.awt.GridBagConstraints gridBagConstraints;
 
-        panelFondo1 = new PanelFondo();
-        BtnJugar = new javax.swing.JButton();
+        panelFondo_MZ21 = new MZ_Design.PanelFondo_MZ2();
         BtnHistorial = new javax.swing.JButton();
         BtnCargarPartida = new javax.swing.JButton();
+        BtnJugar = new javax.swing.JButton();
         jSelecDificultad = new javax.swing.JComboBox<>();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        setPreferredSize(new java.awt.Dimension(800, 500));
+        setResizable(false);
 
-        BtnJugar.setText("Jugar");
-        BtnJugar.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        panelFondo_MZ21.setLayout(new java.awt.GridBagLayout());
 
         BtnHistorial.setText("Ver histórico");
         BtnHistorial.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         BtnHistorial.addActionListener(this::BtnHistorialActionPerformed);
+        gridBagConstraints = new java.awt.GridBagConstraints();
+        gridBagConstraints.gridx = 0;
+        gridBagConstraints.gridy = 3;
+        gridBagConstraints.gridwidth = 6;
+        gridBagConstraints.fill = java.awt.GridBagConstraints.HORIZONTAL;
+        gridBagConstraints.insets = new java.awt.Insets(30, 0, 30, 0);
+        panelFondo_MZ21.add(BtnHistorial, gridBagConstraints);
 
         BtnCargarPartida.setText("Cargar Partida");
         BtnCargarPartida.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        gridBagConstraints = new java.awt.GridBagConstraints();
+        gridBagConstraints.gridx = 0;
+        gridBagConstraints.gridy = 6;
+        gridBagConstraints.gridwidth = 6;
+        gridBagConstraints.fill = java.awt.GridBagConstraints.HORIZONTAL;
+        gridBagConstraints.insets = new java.awt.Insets(30, 0, 30, 0);
+        panelFondo_MZ21.add(BtnCargarPartida, gridBagConstraints);
+
+        BtnJugar.setText("Jugar");
+        BtnJugar.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        gridBagConstraints = new java.awt.GridBagConstraints();
+        gridBagConstraints.gridx = 0;
+        gridBagConstraints.gridy = 0;
+        gridBagConstraints.gridwidth = 6;
+        gridBagConstraints.fill = java.awt.GridBagConstraints.HORIZONTAL;
+        gridBagConstraints.insets = new java.awt.Insets(30, 0, 30, 0);
+        panelFondo_MZ21.add(BtnJugar, gridBagConstraints);
 
         jSelecDificultad.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "FACIL", "MEDIO", "DIFICIL" }));
         jSelecDificultad.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        gridBagConstraints = new java.awt.GridBagConstraints();
+        gridBagConstraints.gridx = 13;
+        gridBagConstraints.gridy = 3;
+        gridBagConstraints.gridwidth = 3;
+        gridBagConstraints.insets = new java.awt.Insets(30, 120, 30, 30);
+        panelFondo_MZ21.add(jSelecDificultad, gridBagConstraints);
 
-        javax.swing.GroupLayout panelFondo1Layout = new javax.swing.GroupLayout(panelFondo1);
-        panelFondo1.setLayout(panelFondo1Layout);
-        panelFondo1Layout.setHorizontalGroup(
-            panelFondo1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(panelFondo1Layout.createSequentialGroup()
-                .addGap(135, 135, 135)
-                .addGroup(panelFondo1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
-                    .addComponent(BtnHistorial, javax.swing.GroupLayout.PREFERRED_SIZE, 244, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(BtnCargarPartida, javax.swing.GroupLayout.PREFERRED_SIZE, 244, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(BtnJugar, javax.swing.GroupLayout.PREFERRED_SIZE, 244, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(71, 71, 71)
-                .addComponent(jSelecDificultad, javax.swing.GroupLayout.PREFERRED_SIZE, 185, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(149, Short.MAX_VALUE))
-        );
-        panelFondo1Layout.setVerticalGroup(
-            panelFondo1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(panelFondo1Layout.createSequentialGroup()
-                .addGap(146, 146, 146)
-                .addGroup(panelFondo1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(BtnJugar)
-                    .addComponent(jSelecDificultad, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(69, 69, 69)
-                .addComponent(BtnCargarPartida)
-                .addGap(80, 80, 80)
-                .addComponent(BtnHistorial)
-                .addContainerGap(213, Short.MAX_VALUE))
-        );
-
-        getContentPane().add(panelFondo1, java.awt.BorderLayout.CENTER);
+        getContentPane().add(panelFondo_MZ21, java.awt.BorderLayout.CENTER);
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
     private void BtnHistorialActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_BtnHistorialActionPerformed
-        
+
     }//GEN-LAST:event_BtnHistorialActionPerformed
 
     /**
@@ -123,6 +127,6 @@ public class MansionZombiev2 extends javax.swing.JFrame {
     private javax.swing.JButton BtnHistorial;
     private javax.swing.JButton BtnJugar;
     private javax.swing.JComboBox<String> jSelecDificultad;
-    private PanelFondo panelFondo1;
+    private MZ_Design.PanelFondo_MZ2 panelFondo_MZ21;
     // End of variables declaration//GEN-END:variables
 }

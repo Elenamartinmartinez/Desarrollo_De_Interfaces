@@ -28,18 +28,23 @@ public class Cargar_Partida extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        panelFondo_MZ21 = new MZ_Design.PanelFondo_MZ2();
 
-        javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
-        getContentPane().setLayout(layout);
-        layout.setHorizontalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 400, Short.MAX_VALUE)
+        setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        getContentPane().setLayout(new javax.swing.BoxLayout(getContentPane(), javax.swing.BoxLayout.LINE_AXIS));
+
+        javax.swing.GroupLayout panelFondo_MZ21Layout = new javax.swing.GroupLayout(panelFondo_MZ21);
+        panelFondo_MZ21.setLayout(panelFondo_MZ21Layout);
+        panelFondo_MZ21Layout.setHorizontalGroup(
+            panelFondo_MZ21Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 800, Short.MAX_VALUE)
         );
-        layout.setVerticalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 300, Short.MAX_VALUE)
+        panelFondo_MZ21Layout.setVerticalGroup(
+            panelFondo_MZ21Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 500, Short.MAX_VALUE)
         );
+
+        getContentPane().add(panelFondo_MZ21);
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
@@ -70,5 +75,6 @@ public class Cargar_Partida extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private MZ_Design.PanelFondo_MZ2 panelFondo_MZ21;
     // End of variables declaration//GEN-END:variables
 }

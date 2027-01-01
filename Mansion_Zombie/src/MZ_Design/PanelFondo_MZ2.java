@@ -3,16 +3,15 @@ package MZ_Design;
 
 import java.awt.Graphics;
 import java.awt.Image;
-import javax.swing.ImageIcon;
 import javax.swing.JPanel;
 
-public class PanelFondo extends JPanel {
+public class PanelFondo_MZ2 extends JPanel {
 
     private Image imagen;
 
-    public PanelFondo() {
+    public PanelFondo_MZ2() {
         try {
-            java.net.URL url = PanelFondo.class.getResource("/Imagenes/FondoMansion.png");
+            java.net.URL url = PanelFondo_MZ2.class.getResource("/Imagenes/FondoMansion.png");
             if (url != null) {
                 imagen = javax.imageio.ImageIO.read(url);
             }
